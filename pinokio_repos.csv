@@ -15,7 +15,7 @@ ai-video-composer,,https://github.com/pinokiofactory/ai-video-composer,2024-11-2
 applio-old,,https://github.com/pinokiofactory/applio-old,2024-06-17T22:35:00Z,2024-09-12T13:25:42Z,2024-06-24T21:39:45Z,1,,,,,
 artist,,https://github.com/pinokiofactory/artist,2024-07-30T14:02:34Z,2025-04-23T21:33:35Z,2025-04-23T21:33:31Z,2,,,,,
 augmentoolkit,,https://github.com/pinokiofactory/augmentoolkit,2024-05-16T12:39:35Z,2024-10-19T17:14:02Z,2024-08-15T01:13:13Z,2,,,,,
-aura-sr-upscaler,,https://github.com/pinokiofactory/aura-sr-upscaler,2024-07-31T12:18:57Z,2026-11-25T15:16:11Z,2026-04-30T23:13:43Z,2,,,,,
+aura-sr-upscaler,,https://github.com/pinokiofactory/aura-sr-upscaler,2024-07-31T12:18:57Z,2026-12-01T02:44:21Z,2026-04-30T23:13:43Z,2,,,,,
 autogpt,,https://github.com/pinokiofactory/autogpt,2024-07-19T14:00:12Z,2026-03-23T07:33:59Z,2024-09-11T05:57:21Z,2,,,,,
 controlyourself,,https://github.com/pinokiofactory/controlyourself,2024-11-26T09:11:44Z,2024-11-26T11:00:33Z,2024-11-26T11:00:30Z,0,,,,,
 diffrhythm,,https://github.com/pinokiofactory/diffrhythm,2025-03-04T22:13:30Z,2026-01-15T18:34:00Z,2025-12-05T01:50:29Z,14,,,,,
@@ -41,7 +41,7 @@ oasis,,https://github.com/pinokiofactory/oasis,2024-10-31T23:24:32Z,2024-10-31T2
 ominicontrol,,https://github.com/pinokiofactory/ominicontrol,2024-11-25T21:32:15Z,2024-11-27T09:17:35Z,2024-11-27T09:17:32Z,0,,,,,
 omnigen,,https://github.com/pinokiofactory/omnigen,2024-10-23T18:24:35Z,2026-06-05T17:24:01Z,2026-05-26T19:49:13Z,3,,,,,
 open-webui,,https://github.com/pinokiofactory/open-webui,2024-07-23T16:53:00Z,2026-08-26T14:34:20Z,2026-08-18T12:41:09Z,13,,,,,
-openui,,https://github.com/pinokiofactory/openui,2024-05-08T08:33:21Z,2026-10-05T11:09:48Z,2024-11-28T23:09:18Z,2,,,,,
+openui,,https://github.com/pinokiofactory/openui,2024-05-08T08:33:21Z,2026-12-01T18:51:27Z,2024-11-28T23:09:18Z,2,,,,,
 pcm,,https://github.com/pinokiofactory/pcm,2024-06-05T15:35:00Z,2026-03-10T07:04:59Z,2025-03-20T03:06:07Z,0,,,,,
 photomaker2,,https://github.com/pinokiofactory/photomaker2,2024-07-22T16:01:32Z,2026-06-05T17:25:06Z,2026-04-23T19:53:48Z,1,,,,,
 rc-stableaudio,,https://github.com/pinokiofactory/rc-stableaudio,2024-07-29T14:44:01Z,2026-04-25T02:38:23Z,2026-04-25T02:38:19Z,0,,,,,
@@ -61,7 +61,7 @@ applio,Pinokio Installer for Applio,https://github.com/pinokiofactory/applio,202
 liveportrait,,https://github.com/pinokiofactory/liveportrait,2024-07-22T12:47:06Z,2026-11-27T05:28:48Z,2026-04-28T23:37:19Z,4,KlingAIResearch/LivePortrait,https://github.com/KlingAIResearch/LivePortrait,2024-07-03T16:15:03Z,2026-11-29T14:41:30Z,293
 Orpheus-TTS-FastAPI,,https://github.com/pinokiofactory/Orpheus-TTS-FastAPI,2025-03-23T05:39:00Z,2026-11-21T20:23:51Z,2026-06-22T00:43:13Z,4,Lex-au/Orpheus-FastAPI,https://github.com/Lex-au/Orpheus-FastAPI,2025-03-21T15:24:16Z,2026-10-22T17:57:06Z,19
 mlx-video-transcription,,https://github.com/pinokiofactory/mlx-video-transcription,2024-08-19T17:41:12Z,2026-04-08T13:24:01Z,2024-10-03T19:11:23Z,0,RayFernando1337/MLX-Auto-Subtitled-Video-Generator,https://github.com/RayFernando1337/MLX-Auto-Subtitled-Video-Generator,2024-07-30T08:44:41Z,2026-11-28T23:44:22Z,4
-cube,,https://github.com/pinokiofactory/cube,2025-03-20T21:16:36Z,2026-01-24T17:31:53Z,2025-12-02T21:01:20Z,1,Roblox/cube,https://github.com/Roblox/cube,2025-03-11T22:09:47Z,2026-11-29T05:00:12Z,35
+cube,,https://github.com/pinokiofactory/cube,2025-03-20T21:16:36Z,2026-12-04T21:39:42Z,2025-12-02T21:01:20Z,1,Roblox/cube,https://github.com/Roblox/cube,2025-03-11T22:09:47Z,2026-12-05T12:30:37Z,35
 Ultimate-TTS-Studio,"🟢 NVIDIA ONLY – All-in-One TTS App with Kokoro, KittenTTS, Higgs audio, Chatterbox, Fish-Speech, F5 & index-tts & indextts2, Supports Conversation Mode & eBook-to-Audiobook. All features work across all engines in a unified interface except vibe voice which is it's own app panel.",https://github.com/pinokiofactory/Ultimate-TTS-Studio,2025-11-25T20:10:36Z,2026-10-07T14:28:17Z,2026-02-18T00:45:10Z,4,SUP3RMASS1VE/Ultimate-TTS-Studio-SUP3R-Edition,https://github.com/SUP3RMASS1VE/Ultimate-TTS-Studio-SUP3R-Edition,2025-06-06T14:54:06Z,2026-11-28T02:18:21Z,29
 hertz,,https://github.com/pinokiofactory/hertz,2024-11-04T01:04:51Z,2024-11-05T08:54:25Z,2024-11-05T08:54:21Z,0,Standard-Intelligence/hertz-dev,https://github.com/Standard-Intelligence/hertz-dev,2024-11-03T14:41:39Z,2026-11-17T17:40:19Z,16
 Hunyuan3D-2,,https://github.com/pinokiofactory/Hunyuan3D-2,2025-01-25T04:41:01Z,2025-11-09T20:06:13Z,2025-11-09T20:06:10Z,5,Tencent-Hunyuan/Hunyuan3D-2,https://github.com/Tencent-Hunyuan/Hunyuan3D-2,2025-01-21T05:21:35Z,2026-11-29T14:49:15Z,255
@@ -74,7 +74,7 @@ echomimic2,,https://github.com/pinokiofactory/echomimic2,2024-11-24T07:52:04Z,20
 macOS-use,We Make Mac apps accessible for AI agents,https://github.com/pinokiofactory/macOS-use,2025-02-18T16:54:37Z,2026-08-26T11:39:14Z,2025-04-01T04:14:59Z,0,browser-use/macOS-use,https://github.com/browser-use/macOS-use,2025-01-23T00:35:15Z,2026-11-25T23:24:56Z,15
 browser-use,,https://github.com/pinokiofactory/browser-use,2025-01-19T21:55:50Z,2026-01-27T14:53:11Z,2025-04-01T04:25:12Z,2,browser-use/web-ui,https://github.com/browser-use/web-ui,2025-01-02T01:29:44Z,2026-11-29T12:19:34Z,329
 uno,,https://github.com/pinokiofactory/uno,2025-04-10T18:31:57Z,2026-10-14T16:11:57Z,2025-12-02T20:55:25Z,2,bytedance/UNO,https://github.com/bytedance/UNO,2025-04-01T13:25:11Z,2026-11-22T01:45:20Z,30
-Hunyuan3d-2-lowvram,,https://github.com/pinokiofactory/Hunyuan3d-2-lowvram,2025-01-25T04:44:25Z,2026-10-14T16:11:44Z,2026-08-13T15:01:39Z,15,deepbeepmeep/Hunyuan3D-2GP,https://github.com/deepbeepmeep/Hunyuan3D-2GP,2025-01-22T01:50:03Z,2026-11-23T21:56:14Z,20
+Hunyuan3d-2-lowvram,,https://github.com/pinokiofactory/Hunyuan3d-2-lowvram,2025-01-25T04:44:25Z,2026-12-04T17:01:14Z,2026-08-13T15:01:39Z,15,deepbeepmeep/Hunyuan3D-2GP,https://github.com/deepbeepmeep/Hunyuan3D-2GP,2025-01-22T01:50:03Z,2026-12-04T17:01:23Z,20
 hunyuanvideo,,https://github.com/pinokiofactory/hunyuanvideo,2024-12-11T01:55:53Z,2026-11-19T23:52:04Z,2025-12-02T20:58:56Z,2,deepbeepmeep/HunyuanVideoGP,https://github.com/deepbeepmeep/HunyuanVideoGP,2024-12-10T18:34:42Z,2026-11-28T09:34:05Z,13
 wan,,https://github.com/pinokiofactory/wan,2025-03-03T17:32:45Z,2026-11-15T03:07:03Z,2026-11-23T00:43:59Z,21,deepbeepmeep/WanGP,https://github.com/deepbeepmeep/WanGP,2025-02-27T23:52:36Z,2026-11-29T15:01:59Z,1436
 yue,,https://github.com/pinokiofactory/yue,2025-01-29T11:22:39Z,2026-02-11T18:06:59Z,2025-12-02T21:56:04Z,7,deepbeepmeep/YuEGP,https://github.com/deepbeepmeep/YuEGP,2025-01-28T07:23:51Z,2026-11-22T11:44:21Z,21
