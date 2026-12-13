@@ -410,7 +410,7 @@
     "description": "",
     "html_url": "https://github.com/pinokiofactory/flux-webui",
     "created_at": "2024-08-07T15:22:56Z",
-    "updated_at": "2026-11-05T02:38:30Z",
+    "updated_at": "2026-12-12T21:34:10Z",
     "pushed_at": "2026-05-01T00:58:55Z",
     "open_issues": 22,
     "upstream_name": "",
@@ -816,13 +816,13 @@
     "description": "Pinokio Installer for Applio",
     "html_url": "https://github.com/pinokiofactory/applio",
     "created_at": "2024-09-13T18:29:14Z",
-    "updated_at": "2026-10-22T04:24:12Z",
+    "updated_at": "2026-12-13T16:18:58Z",
     "pushed_at": "2026-10-22T04:24:08Z",
     "open_issues": 1,
     "upstream_name": "IAHispano/Applio",
     "upstream_url": "https://github.com/IAHispano/Applio",
     "upstream_created_at": "2023-08-07T22:42:16Z",
-    "upstream_updated_at": "2026-11-28T21:13:50Z",
+    "upstream_updated_at": "2026-12-13T20:35:58Z",
     "upstream_open_issues": 29
   },
   {
@@ -1082,14 +1082,14 @@
     "description": "",
     "html_url": "https://github.com/pinokiofactory/wan",
     "created_at": "2025-03-03T17:32:45Z",
-    "updated_at": "2026-11-15T03:07:03Z",
-    "pushed_at": "2026-11-23T00:43:59Z",
+    "updated_at": "2026-12-09T11:41:17Z",
+    "pushed_at": "2026-12-09T01:26:45Z",
     "open_issues": 21,
     "upstream_name": "deepbeepmeep/WanGP",
     "upstream_url": "https://github.com/deepbeepmeep/WanGP",
     "upstream_created_at": "2025-02-27T23:52:36Z",
-    "upstream_updated_at": "2026-11-29T15:01:59Z",
-    "upstream_open_issues": 1436
+    "upstream_updated_at": "2026-12-13T19:31:53Z",
+    "upstream_open_issues": 1478
   },
   {
     "name": "yue",
@@ -1390,14 +1390,14 @@
     "description": "",
     "html_url": "https://github.com/pinokiofactory/cogstudio",
     "created_at": "2024-09-20T10:46:17Z",
-    "updated_at": "2026-10-07T17:23:49Z",
+    "updated_at": "2026-12-07T16:25:13Z",
     "pushed_at": "2026-08-28T03:33:37Z",
     "open_issues": 38,
     "upstream_name": "zai-org/CogVideo",
     "upstream_url": "https://github.com/zai-org/CogVideo",
     "upstream_created_at": "2022-05-29T06:46:18Z",
-    "upstream_updated_at": "2026-11-29T11:16:48Z",
-    "upstream_open_issues": 117
+    "upstream_updated_at": "2026-12-13T21:10:22Z",
+    "upstream_open_issues": 120
   },
   {
     "name": "cogvideo",
